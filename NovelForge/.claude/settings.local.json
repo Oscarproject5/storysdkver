@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/oscar/OneDrive/Desktop/projects/onedrive/Documents/make-stories/artifacts/novel_20251012_205329/manuscript/**)",
+      "Read(//c/Users/oscar/OneDrive/Desktop/projects/onedrive/Documents/make-stories/artifacts/novel_20251012_205329/drafts/**)",
+      "Read(//c/Users/oscar/OneDrive/Desktop/projects/onedrive/Documents/make-stories/artifacts/novel_20251012_205329/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

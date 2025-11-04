@@ -1,0 +1,55 @@
+# NovelForge Style Configuration
+# Defines narrative constraints and preferences
+
+narrative:
+  pov: "third_person_limited"  # Options: first_person, third_person_limited, third_person_omniscient
+  tense: "past"  # Options: past, present
+  tone: "dramatic"  # Options: dramatic, humorous, dark, light, satirical
+  voice: "neutral"  # Options: neutral, formal, casual, poetic
+
+constraints:
+  # Words or phrases to avoid
+  disallowed_words:
+    - "suddenly"
+    - "very"
+    - "really"
+    - "just"
+    - "literally"
+
+  # Maximum allowed head-hopping within a scene
+  max_pov_switches_per_scene: 0
+
+  # Require consistent verb tense (no sudden shifts)
+  enforce_tense_consistency: true
+
+  # Flag clichés
+  flag_cliches: true
+
+  # Maximum adjectives per sentence
+  max_adjectives_per_sentence: 3
+
+formatting:
+  # Scene break marker
+  scene_break: "***"
+
+  # Chapter heading format
+  chapter_heading: "## Chapter {number}: {title}"
+
+  # Paragraph indent (spaces)
+  indent_spaces: 0
+
+  # Line spacing
+  line_spacing: "double"
+
+quality:
+  # Minimum words per scene
+  min_scene_length: 800
+
+  # Maximum words per scene
+  max_scene_length: 3000
+
+  # Target novel length (words)
+  target_length: 80000
+
+  # Minimum dialogue percentage per chapter
+  min_dialogue_percentage: 15

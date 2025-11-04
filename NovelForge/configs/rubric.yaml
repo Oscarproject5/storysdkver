@@ -1,0 +1,77 @@
+# NovelForge Grading Rubric
+# Weighted scoring system for chapter quality assessment
+
+# Total must equal 100
+weights:
+  clarity: 15          # Prose is clear and understandable
+  stakes: 15           # Reader understands what's at risk
+  pacing: 15           # Scene moves at appropriate speed
+  continuity: 20       # No timeline/fact/character contradictions
+  voice: 10            # Consistent narrative voice and POV
+  dialogue: 10         # Natural, distinct character voices
+  description: 10      # Vivid without purple prose
+  grammar: 5           # Technical correctness
+
+# Each criterion scored 0-10
+scoring_guide:
+  clarity:
+    description: "Prose is easy to follow; no confusing constructions"
+    excellent: 9-10    # Crystal clear
+    good: 7-8          # Mostly clear
+    acceptable: 5-6    # Some confusion
+    poor: 0-4          # Hard to understand
+
+  stakes:
+    description: "Reader knows what characters want and what happens if they fail"
+    excellent: 9-10    # Stakes clear and compelling
+    good: 7-8          # Stakes present
+    acceptable: 5-6    # Vague stakes
+    poor: 0-4          # No clear stakes
+
+  pacing:
+    description: "Scene doesn't drag or rush"
+    excellent: 9-10    # Perfect rhythm
+    good: 7-8          # Good flow
+    acceptable: 5-6    # Some slow spots
+    poor: 0-4          # Too slow or too rushed
+
+  continuity:
+    description: "No contradictions in facts, timeline, character traits, or world rules"
+    excellent: 9-10    # Perfectly consistent
+    good: 7-8          # Minor consistency
+    acceptable: 5-6    # Some contradictions
+    poor: 0-4          # Major contradictions
+
+  voice:
+    description: "Consistent POV and narrative voice throughout"
+    excellent: 9-10    # Perfect consistency
+    good: 7-8          # Mostly consistent
+    acceptable: 5-6    # Some drift
+    poor: 0-4          # Voice/POV breaks
+
+  dialogue:
+    description: "Characters sound distinct and natural"
+    excellent: 9-10    # Distinctive voices
+    good: 7-8          # Natural dialogue
+    acceptable: 5-6    # Serviceable
+    poor: 0-4          # Wooden or samey
+
+  description:
+    description: "Vivid sensory detail without over-writing"
+    excellent: 9-10    # Perfectly balanced
+    good: 7-8          # Good imagery
+    acceptable: 5-6    # Adequate
+    poor: 0-4          # Too sparse or purple
+
+  grammar:
+    description: "Correct spelling, punctuation, and syntax"
+    excellent: 9-10    # Nearly flawless
+    good: 7-8          # Few errors
+    acceptable: 5-6    # Some errors
+    poor: 0-4          # Many errors
+
+# Pass threshold (out of 100)
+pass_threshold: 78
+
+# Maximum revision loops before manual review
+max_revision_loops: 3

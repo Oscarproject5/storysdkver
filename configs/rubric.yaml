@@ -1,0 +1,76 @@
+---
+rubric_version: "1.0"
+passing_score: 75
+max_score: 100
+
+categories:
+  - name: "Clarity and Comprehension"
+    weight: 15
+    description: "Scene events are clear, logical, and easy to follow"
+    criteria:
+      - "Reader can understand what happens in the scene"
+      - "Character actions and motivations are clear"
+      - "Cause and effect relationships are logical"
+
+  - name: "Stakes and Tension"
+    weight: 20
+    description: "Scene maintains urgency and forward momentum"
+    criteria:
+      - "Stakes are clear and compelling"
+      - "Tension builds throughout the scene"
+      - "Conflict is present and engaging"
+
+  - name: "Pacing and Momentum"
+    weight: 15
+    description: "Scene moves at appropriate speed without dragging or rushing"
+    criteria:
+      - "No unnecessary exposition or info dumps"
+      - "Action beats are well-timed"
+      - "Scene doesn't overstay its purpose"
+
+  - name: "Continuity and Consistency"
+    weight: 10
+    description: "Scene aligns with established worldbuilding and character facts"
+    criteria:
+      - "No contradictions with previous events"
+      - "Character behavior matches established traits"
+      - "World rules are followed"
+
+  - name: "Voice and Style Adherence"
+    weight: 20
+    description: "Writing matches the established style guide"
+    criteria:
+      - "Consistent POV and tense"
+      - "Tone matches mood requirements"
+      - "Style patterns are followed (minimalist, punchy, etc.)"
+
+  - name: "Dialogue Quality"
+    weight: 10
+    description: "Dialogue sounds natural and serves the story"
+    criteria:
+      - "Characters sound distinct and authentic"
+      - "Dialogue reveals character or advances plot"
+      - "No on-the-nose exposition through speech"
+
+  - name: "Description and Imagery"
+    weight: 5
+    description: "Sensory details enhance without slowing pace"
+    criteria:
+      - "Setting is grounded in concrete details"
+      - "Imagery matches the style requirements"
+      - "No purple prose or overwriting"
+
+  - name: "Grammar and Mechanics"
+    weight: 5
+    description: "Technical writing quality"
+    criteria:
+      - "No significant grammatical errors"
+      - "Punctuation is correct"
+      - "Sentence construction is sound"
+
+scoring_guide:
+  90-100: "Exceptional - publish-ready quality"
+  80-89: "Strong - minor polish needed"
+  75-79: "Good - meets requirements with small issues"
+  65-74: "Needs revision - significant improvements required"
+  0-64: "Needs major revision - fundamental problems"
